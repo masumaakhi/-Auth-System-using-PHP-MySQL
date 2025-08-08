@@ -1,0 +1,508 @@
+/* style.css */
+
+/* === Base Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* === NAV CSS added from nav.php === */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  background-color: white;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #444;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.user-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.user-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ccc;
+  color: white;
+  text-align: center;
+  line-height: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: white;
+  min-width: 200px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+  border-radius: 5px;
+}
+
+.dropdown-menu a {
+  padding: 10px;
+  display: block;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.user-dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+h1, h2 {
+  margin-top: 100px;
+}
+
+.get-started {
+  margin-top: 30px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 1px solid #999;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* === Input === */
+input {
+  color: black;
+  opacity: 100%;
+}
+
+/* === Layout Wrappers === */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 30px; /* nav.php থাকলে কিছু gap দিব */
+}
+.wrapper-register {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding-top: 15px; */
+}
+
+/* === Box Styles === */
+.login-box, .signup-box {
+  padding: 20px 40px;
+  border-radius: 12px;
+  opacity: 70%;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  max-width: 500px;
+  width: 100%;
+}
+
+.login-box h2, .signup-box h2 {
+  font-size: 28px;
+  color: black;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.login-box p, .signup-box p {
+  font-size: 14px;
+  color: black;
+  margin-bottom: 30px;
+}
+
+/* === Form === */
+.form-label {
+  font-size: 16px;
+  color: black;
+  margin-bottom: 5px;
+  display: flex;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: #4d5d73 1px solid;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: #08090bff;
+}
+
+.forgot {
+  color: rgb(6, 115, 248);
+  font-size: 14px;
+  text-decoration: none;
+  display: block;
+  margin: 10px 0 20px;
+}
+
+/* === Buttons === */
+.login-btn, .signup-btn {
+  background: linear-gradient(to right, rgb(125, 127, 245), rgb(17, 106, 249));
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+/* === Bottom Text === */
+.bottom-text {
+  font-size: 15px;
+  margin-top: 20px;
+  color: black;
+}
+
+.bottom-text a {
+  color: #4495f8;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* === Error Message === */
+.error-message {
+  color: #f87171;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* === Success Message === */
+.success-message {
+  color: #4ade80;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+
+
+/* === Profile Page Styles === */
+.profile-card {
+  max-width: 420px;
+  margin: 0 auto 50px auto;
+  padding: 40px 30px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.profile-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px auto;
+  border: 2px solid #eee;
+}
+
+.profile-letter {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #a18cd1;
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px auto;
+  border: 2px solid #eee;
+}
+
+.profile-card h2 {
+  margin: 10px 0 5px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+}
+
+.profile-card p {
+  font-size: 14px;
+  color: #444;
+  margin: 6px 0;
+}
+
+.profile-card p strong {
+  font-weight: 600;
+  color: #111;
+}
+
+.logout-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 22px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #d32f2f;
+}
+
+
+/* === Admin User Table Modern Style === */
+.table-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  overflow-x: auto;
+  padding: 0 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-table th {
+  background-color: #f9fafb;
+  color: #6b7280;
+  font-weight: 600;
+  text-align: left;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 18px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.admin-table td {
+  padding: 16px 20px;
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  color: #111827;
+  border-bottom: 1px solid #f3f4f6;
+  vertical-align: middle;
+  background-color: #fff;
+}
+
+.admin-table td img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+.admin-table td a {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+  margin-right: 10px;
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.admin-table td a:hover {
+  text-decoration: underline;
+}
+
+/* Highlight first column (ID) */
+.admin-table td:first-child {
+  font-weight: bold;
+  color: #111;
+}
+
+.admin-table tr:first-child th:first-child {
+  border-top-left-radius: 10px;
+}
+.admin-table tr:first-child th:last-child {
+  border-top-right-radius: 10px;
+}
+.admin-table tr:last-child td:first-child {
+  border-bottom-left-radius: 10px;
+}
+.admin-table tr:last-child td:last-child {
+  border-bottom-right-radius: 10px;
+}
+
+
+/* === Edit User Form Style (Login Form Style) === */
+.edit-form-container {
+  max-width: 420px;
+  margin: 140px auto 50px auto;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+  text-align: center;
+}
+
+.edit-form-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #333;
+  margin-top: 0;
+}
+
+.edit-form-container p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.edit-form-container label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.edit-form-container input,
+.edit-form-container select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.edit-form-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #a18cd1, #4a90e2);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.edit-form-container button:hover {
+  background: linear-gradient(to right, #8e7cc3, #3b7fd1);
+}
+
+/* === Change Password Form Style === */
+.password-change-container {
+  max-width: 420px;
+  margin: 140px auto 50px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.password-change-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #111;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.password-change-container label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.password-change-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.password-change-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #a18cd1, #4a90e2);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.password-change-container button:hover {
+  background: linear-gradient(to right, #8e7cc3, #3b7fd1);
+}
+
+.password-change-container .error-message {
+  color: #f44336;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.password-change-container .success-message {
+  color: #4caf50;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-table th, .admin-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
